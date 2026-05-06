@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <style>
+    path { fill: #1e293b; } /* Dark slate for Light Mode */
+    @media (prefers-color-scheme: dark) {
+      path { fill: #3b82f6; } /* Bright blue for Dark Mode */
+    }
+  </style>
+  <!-- Example: A minimalist geometric 'O' with a tech slash -->
+  <path d="M16 4C9.37 4 4 9.37 4 16s5.37 12 12 12 12-5.37 12-12S22.63 4 16 4zm0 20c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/>
+  <path d="M20 12l-8 8"/> 
+</svg>
